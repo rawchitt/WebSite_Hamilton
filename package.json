@@ -1,0 +1,24 @@
+{
+    "name": "lewis-hamilton-website",
+    "version": "1.0.0",
+    "description": "Official website of Lewis Hamilton - 7-time Formula 1 World Champion",
+    "main": "index.html",
+    "scripts": {
+        "dev": "python -m http.server 8000",
+        "build": "echo 'Static site - no build required'",
+        "start": "python -m http.server 8000"
+    },
+    "keywords": [
+        "Lewis Hamilton",
+        "Formula 1",
+        "F1",
+        "Racing",
+        "Sports"
+    ],
+    "author": "Vinnovate Project",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/yourusername/lewis-hamilton-website.git"
+    }
+}

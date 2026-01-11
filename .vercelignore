@@ -1,0 +1,22 @@
+# Batch files (Windows-specific)
+*.bat
+
+# Documentation (optional - remove if you want these deployed)
+HOW_TO_RUN.md
+QUICK_START.md
+
+# Git
+.git
+.gitignore
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode
+.idea
+*.swp
+*.swo
+*~
